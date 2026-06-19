@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather API</title>
+    <script src="https://kit.fontawesome.com/3dc57f6ae5.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <link rel="icon" href="../images/rain.png">
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <section class="main">
+        <div class="welcome">
+            <div class="container">
+                <img src="/images/few clouds.png" alt="">
+                <p><span>Weather</span><label for="">Forecasts</label></p>
+                <button type="button" id="wlcm">Get Start</button>
+            </div>
+        </div>
+         <div class="weather off" id="weather">
+            <div class="container">
+                <div class="weatherInput">
+                    <i class="bxf bx-location bx-remove-padding" id="search"></i>
+                    <input type="text" placeholder="Enter a location..." id="location">
+                    <button type="button" class="search" value=""><p><i class="bx bx-search bx-remove-padding"></i>&nbsp;Search </p></button>
+                </div>
+                <div class="weatherBox off">
+                    <div class="cityName">
+                        <p id="city_name">nothing here :)</p>
+                    </div>
+                    <div class="temp_stat">
+                        <p id="temp">0°</p>
+                        <p id="status">:)</p>
+                        <div class="img" id="condition"></div>
+                    </div>
+                    <div class="details" id="details">
+                        <div class="humidity">
+                            <div class="logo">
+                                <i class="bx bx-water bx-remove-padding"></i>
+                            </div>
+                            <div class="hum_detail">
+                                <b id="hum_value">%</b>
+                                <p>Humidity</p>
+                            </div>
+                        </div>
+                        <div class="wind">
+                             <div class="logo">
+                                <i class="bx bx-wind bx-remove-padding"></i>
+                            </div>
+                            <div class="wind_detail">
+                                <b id="wind_value">Km/h</b>
+                                <p>Wind</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="error off" id="error">
+                </div>
+            </div>
+         </div>
+         <script src="/scripts/script.js"></script>
+    </section>
+    <footer>
+       <p>Made with <i class="fa-solid fa-heart" id="heart"></i> by<span> Ibrahim Thebti</span></p>
+        <nav>
+            <ul>
+                <li><a href="https://www.facebook.com/ibrhymth"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="https://www.instagram.com/ibrhmthebty"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/ibrahim-thebti/"><i class="fa-brands fa-linkedin"></i></a></li>
+            </ul>
+        </nav></footer>
+</body>
+</html>
